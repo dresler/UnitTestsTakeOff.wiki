@@ -13,5 +13,5 @@ This documentation is primarly intended to .Net developers. It contains a demo s
 
 ## Chapters
 
-* [Location of tests](location.md)
+* [[Location of test classes]]
 
