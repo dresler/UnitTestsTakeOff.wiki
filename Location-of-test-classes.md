@@ -1,7 +1,5 @@
 _Recommendations below are just my subjective opinions. Better solutions and ideas are welcomed._
 
-# Location of test classes
-
 * **Don't mix tested (production) code and test code (tests) in a project.**
   * Test code is separated from production code at project level.
   * We don't want to deploy any test classes into production environment.
