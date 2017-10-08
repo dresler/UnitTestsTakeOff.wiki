@@ -61,4 +61,4 @@ namespace Tests.MyCompany.MyProject.MyFolder
 }
 ```
 
-_The recommendations above are just my subjective opinions. Better solutions and ideas are welcomed._
+Next: [[Naming rules for test classes and methods]]
